@@ -1,2 +1,2 @@
 # Chocolate-Business-data
-Total Data About Business
+Power BI project for Chocolate Sales Analysis
